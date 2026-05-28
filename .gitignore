@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Local settings
+local_settings.py
+settings.local.py
+
+# Output files
+output.json
+output.csv
+*.json
+*.csv
+
+# Build artifacts
+akshare_cli.egg-info/
+*.egg-info/
+build/
+dist/
+*.egg
+*.so
+*.o
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Package metadata
+*.dist-info/
+
+# Temporary files
+*.tmp
+*.bak
